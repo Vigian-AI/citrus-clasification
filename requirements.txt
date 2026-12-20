@@ -1,0 +1,24 @@
+# --- Pustaka Inti Deep Learning (Ekosistem TensorFlow 2.15) ---
+tensorflow==2.15.0
+tf-keras==2.15.0
+tensorflow-hub>=0.16.1
+tensorflowjs>=4.20.0
+keras==2.15.0
+keras-cv==0.9.0
+
+# --- Pengolahan Data & Visualisasi ---
+numpy==1.26.4
+pandas==3.0.3
+scikit-learn==1.9.0
+scipy==1.17.1
+matplotlib==3.10.9
+seaborn==0.13.2
+pillow==12.2.0
+opencv-python
+
+# --- Utilitas Lingkungan & Perangkat Kerja ---
+ipykernel
+kagglehub==1.0.1
+requests==2.34.2
+tqdm==4.67.3
+pyyaml==6.0.3
